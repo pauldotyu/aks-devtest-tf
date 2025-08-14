@@ -1,4 +1,11 @@
-# AKS + ACR with Terraform
+> [!NOTE]
+> This code was generated with the help of GitHub Copilot Agent in VS Code using the GPT-5 (preview) model and [Terraform MCP server](https://developer.hashicorp.com/terraform/docs/tools/mcp-server).
+> An image of the AKS preset configuration for Dev/Test was uploaded along with the following prompt:
+> ```text
+> I'd like to deploy an AKS cluster with a linked Azure Container Registry using the dev/test configuration highlighted in the pasted image. Can you generate all the Terraform files needed for this using the latest azurerm provider and make sure the Terraform is simple, clean and well formatted. Then document the usage of the Terraform in a README.
+> ```
+
+# Dev/Test AKS + ACR with Terraform
 
 This Terraform project provisions:
 
