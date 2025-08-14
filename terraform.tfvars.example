@@ -1,0 +1,13 @@
+resource_group_name = "rg-aks-devtest-demo"
+location            = "eastus"
+aks_name            = "aks-demo-01"
+node_count          = 2
+node_vm_size        = "Standard_D2s_v4"
+acr_name_prefix     = "acrdevtest"
+acr_sku             = "Basic"
+aks_sku_tier        = "Free"
+
+tags = {
+  environment = "dev"
+  owner       = "team-platform"
+}
